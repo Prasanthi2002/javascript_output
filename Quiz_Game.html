@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz Game</title>
+</head>
+<body>
+  <script>
+    // 1. Welcome alert
+    alert("Welcome to the Quiz Game!");
+
+    // 2. Ask user's name
+    const userName = prompt("What's your name?");
+    
+    // 3. Confirm readiness
+    const isReady = confirm(`Hi ${userName}, are you ready to take the quiz?`);
+
+    if (isReady) {
+      // 4. Ask a multiple-choice question
+      const answer = prompt(
+        "Which planet is known as the Red Planet?\n" +
+        "A. Earth\n" +
+        "B. Mars\n" +
+        "C. Jupiter\n" +
+        "D. Venus"
+      );
+
+      // 5. Check answer and show result
+      if (answer.toLowerCase() === "b" || answer.toLowerCase() === "mars") {
+        alert("Correct! Mars is the Red Planet.");
+      } else {
+        alert("Wrong answer. The correct answer is B. Mars.");
+      }
+    } else {
+      alert("No worries! Come back when you're ready.");
+    }
+  </script>
+</body>
+</html>
